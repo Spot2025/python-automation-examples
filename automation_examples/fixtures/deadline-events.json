@@ -1,0 +1,20 @@
+[
+  {
+    "task_key": "demo-project:weekly-report",
+    "title": "Подготовить недельный отчёт",
+    "due": "2099-11-20",
+    "all_day": true,
+    "source_url": "https://example.org/messages/101",
+    "source_quote": "Недельный отчёт нужно подготовить до 20 ноября.",
+    "sent_at": "2099-11-10T09:00:00+03:00"
+  },
+  {
+    "task_key": "demo-project:weekly-report",
+    "title": "Подготовить недельный отчёт",
+    "due": "2099-11-22",
+    "all_day": true,
+    "source_url": "https://example.org/messages/102",
+    "source_quote": "Переносим срок недельного отчёта на 22 ноября.",
+    "sent_at": "2099-11-11T09:00:00+03:00"
+  }
+]

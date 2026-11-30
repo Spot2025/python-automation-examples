@@ -27,5 +27,5 @@ jobs:
         working-directory: ${{ runner.temp }}
         run: |
           python -m automation_examples.api_report --demo --output report.csv
-          python -m automation_examples.job_queue --db jobs.sqlite3 demo
-          python -m automation_examples.job_queue --db jobs.sqlite3 demo
+          python -m automation_examples.curator_demo --output-dir curator-runs
+          python -m automation_examples.curator_demo --output-dir curator-runs
