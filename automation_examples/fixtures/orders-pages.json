@@ -1,0 +1,18 @@
+{
+  "first": {
+    "items": [
+      {"id": "demo-001", "date": "2026-11-01", "amount": "1200.50", "currency": "RUB", "status": "paid"},
+      {"id": "demo-002", "date": "2026-11-01", "amount": "399.50", "currency": "RUB", "status": "paid"},
+      {"id": "demo-003", "date": "2026-11-01", "amount": "100.00", "currency": "RUB", "status": "cancelled"}
+    ],
+    "next_cursor": "page-2"
+  },
+  "page-2": {
+    "items": [
+      {"id": "demo-004", "date": "2026-11-02", "amount": "10.10", "currency": "RUB", "status": "paid"},
+      {"id": "demo-005", "date": "2026-11-02", "amount": "20.20", "currency": "RUB", "status": "paid"},
+      {"id": "demo-006", "date": "2026-11-02", "amount": "5.00", "currency": "USD", "status": "paid"}
+    ],
+    "next_cursor": null
+  }
+}
